@@ -1,0 +1,9 @@
+rm -rf node_modules
+rm -rf .expo
+npm install  # or yarn install / pnpm install
+
+
+
+npx expo install @expo-google-fonts/space-mono expo-font expo-splash-screen
+npm install @expo-google-fonts/space-mono expo-font expo-splash-screen
+npm install expo-linker --legacy-peer-deps
